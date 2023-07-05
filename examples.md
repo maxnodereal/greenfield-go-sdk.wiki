@@ -1,1 +1,0 @@
-# Greenfield Code examples
