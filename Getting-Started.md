@@ -1,6 +1,6 @@
 # Getting Started with the Greenfield SDK for Go
 
-The AWS SDK for Go requires Go 1.19 or later.You can view your current version of Go by running the go version command. For information about installing or upgrading your version of Go, see https://golang.org/doc/install.
+The Greenfield SDK for Go requires Go 1.19 or later.You can view your current version of Go by running the go version command. For information about installing or upgrading your version of Go, see https://golang.org/doc/install.
 
 # Install the Greenfield SDK for Go
 To install the SDK and its dependencies, run the following Go command.
